@@ -1,0 +1,5 @@
+E:/qt_project/DashBoard/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Release/CMakeFiles/DashBoard.dir
+E:/qt_project/DashBoard/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Release/CMakeFiles/edit_cache.dir
+E:/qt_project/DashBoard/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Release/CMakeFiles/rebuild_cache.dir
+E:/qt_project/DashBoard/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Release/CMakeFiles/DashBoard_autogen_timestamp_deps.dir
+E:/qt_project/DashBoard/build/Desktop_Qt_6_9_3_MSVC2022_64bit-Release/CMakeFiles/DashBoard_autogen.dir
